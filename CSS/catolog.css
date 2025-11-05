@@ -313,6 +313,26 @@ nav.menu {
   border-bottom: 2px solid #333;
 }
 
+
+/* ========== Hidden "Learn More" Section ========== */
+.hidden-content {
+  display: none;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.hidden-content.show {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+
 /* Кнопка для открытия панели */
 .sidebar-button {
   position: fixed;
@@ -665,12 +685,176 @@ nav.menu {
 }
 
 
+body {
+  background: var(--bg) !important;
+  color: var(--text) !important;
+}
 
 
+footer {
+  background: var(--card) !important;
+  color: var(--text) !important;
+}
 
 
+.sidebar {
+  background: var(--card) !important;
+  color: var(--text) !important;
+}
+
+.sidebar h2,
+.sidebar label,
+.sidebar select,
+.sidebar input,
+.sidebar button {
+  color: var(--text) !important;
+  background: var(--card) !important;
+  border: 1px solid var(--text) !important;
+}
 
 
+.service_card {
+  background: var(--card) !important;
+  color: var(--text) !important;
+  border: 1px solid rgba(0,0,0,0.15);
+}
+
+.service_card h3,
+.service_card p {
+  color: var(--text) !important;
+}
+
+
+.more-btn {
+  background: var(--accent) !important;
+  color: #fff !important;
+}
+
+.more-btn:hover {
+  background: #ffffff !important;
+  color: var(--accent) !important;
+}
+
+
+.dynamic_cars {
+  background: var(--card) !important;
+  color: var(--text) !important;
+}
+
+.car-item {
+  background: var(--card) !important;
+  color: var(--text) !important;
+  border: 1px solid rgba(0,0,0,0.15);
+}
+
+
+/* ==== Тени только для светлой темы ==== */
+.light-theme .service_card,
+.light-theme .car-item {
+  box-shadow: 0 6px 18px rgba(0,0,0,0.25) !important;
+}
+
+.light-theme .service_card:hover,
+.light-theme .car-item:hover {
+  box-shadow: 0 10px 28px rgba(216, 64, 64, 0.6) !important;
+  transform: translateY(-8px);
+}
+
+/* Плавный переход */
+.theme-transition {
+  transition: background-color .3s, color .3s, border-color .3s;
+}
+
+/* Тёмная тема */
+.dark-theme {
+  --bg: #000;
+  --text: #fff;
+  --card: #111;
+  --accent: #ff1e1e;
+}
+
+/* Светлая тема */
+.light-theme {
+  --bg: #ffffff;
+  --text: #111111;
+  --card: #f2f2f2;
+  --accent: #c40000;
+}
+
+/* Базовые цвета текста */
+body, p, a, span, li, label, input, button, h1, h2, h3, h4, h5, h6 {
+  color: var(--text) !important;
+}
+
+/* Применяем переменные */
+body {
+  background: var(--bg) !important;
+  color: var(--text) !important;
+}
+
+footer, .sidebar {
+  background: var(--card) !important;
+  color: var(--text) !important;
+}
+
+/* Все карточки */
+.card, .service_card, .box, .item, .content, .car-list div {
+  background: var(--card) !important;
+  color: var(--text) !important;
+}
+
+/* Акцентные элементы */
+button, .btn, .link, a:hover {
+  color: var(--accent) !important;
+}
+
+/* ===== ПОЛЗУНОК ТЕМ ===== */
+.theme-toggle {
+  display: flex;
+  align-items: center;
+  gap: .4rem;
+}
+
+.theme-switch {
+  position: relative;
+  width: 44px;
+  height: 24px;
+}
+
+.theme-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  inset: 0;
+  background: #888;
+  border-radius: 24px;
+  transition: .3s;
+}
+
+.slider:before {
+  content: "";
+  position: absolute;
+  height: 18px;
+  width: 18px;
+  left: 3px;
+  bottom: 3px;
+  background: white;
+  border-radius: 50%;
+  transition: .3s;
+}
+
+input:checked + .slider {
+  background: var(--accent);
+}
+
+input:checked + .slider:before {
+  transform: translateX(20px);
+}
 
 
 

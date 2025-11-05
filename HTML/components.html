@@ -12,36 +12,49 @@
 <body class="bg-dark-1 text-light">
 
 
-  <header>
-    <nav class="navbar navbar-expand-lg navbar-dark bg-transparent py-3">
-      <div class="container">
+<!-- ========== SIDEBAR + OVERLAY ========== -->
+<div class="overlay" id="overlay" aria-hidden="true"></div>
 
-        <a class="navbar-brand d-flex align-items-center gap-2" href="../main.html">
-          <img src="/img/360_F_699905865_uAhm2hwqnIucPWzmZXuE8VBJ7dKudgZR-removebg-preview.png"
-               alt="DreamCar logo" width="44" height="44" loading="lazy">
-          <span class="brand-title">D&amp;C</span>
-        </a>
+<aside class="sidebar" id="sidebar" aria-hidden="true">
+  <button class="close-btn" id="closeSidebar">✕</button>
+  <a href="/index.html" class="side-link">Home</a>
+  <a href="/HTML/index2.html" class="side-link">Apps</a>
+  <a href="/HTML/catolog.html" class="side-link">Catalog</a>
+  <a href="/HTML/about.html" class="side-link">About us</a>
+  <a href="/HTML/components.html" class="side-link">Showcase</a>
+</aside>
 
+<!-- ========== HEADER ========== -->
+<header>
+  <div class="container">
+    <nav class="menu">
+      <a href="#" class="menu_logo">
+        <img src="/img/360_F_699905865_uAhm2hwqnIucPWzmZXuE8VBJ7dKudgZR-removebg-preview.png" alt="D&C logo" width="44" height="44" />
+        <span>D&C</span>
+        <div class="theme-toggle">
+              <label class="theme-switch">
+                <input type="checkbox" id="themeSwitch">
+                <span class="slider"></span>
+              </label>
+            </div>
+      </a>
 
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                data-bs-target="#mainNavbar" aria-controls="mainNavbar"
-                aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-
-
-        <div class="collapse navbar-collapse" id="mainNavbar">
-          <ul class="navbar-nav ms-auto align-items-lg-center">
-            <li class="nav-item"><a class="nav-link active" aria-current="page" href="/HTML/main.html">Home</a></li>
-            <li class="nav-item"><a class="nav-link" href="/HTML/index2.html">Apps</a></li>
-            <li class="nav-item"><a class="nav-link" href="/HTML/catolog.html">Catalog</a></li>
-            <li class="nav-item"><a class="nav-link" href="/HTML/about.html">About us</a></li>
-            <li class="nav-item"><a class="nav-link" href="/HTML/components.html">Showcase</a></li>
-          </ul>
-        </div>
+      <div class="menu_links">
+        <a href="/index.html" class="menu_link active">Home</a>
+        <a href="/HTML/index2.html" class="menu_link">Apps</a>
+        <a href="/HTML/catolog.html" class="menu_link">Catalog</a>
+        <a href="/HTML/about.html" class="menu_link">About us</a>
+        <a href="/HTML/components.html" class="menu_link">Showcase</a>
       </div>
+
+      <!-- burger -->
+      <button class="burger" id="burger" aria-expanded="false">
+        <span class="lines"><span></span><span></span><span></span></span>
+      </button>
     </nav>
-  </header>
+  </div>
+</header>
+
 
   <main class="container my-5">
 
@@ -250,5 +263,6 @@
     </script>
   </section>
 <script src="/JS/demo.js" defer></script>
+<script src="/JS/theme-toggle.js"></script>
 </body>
 </html>

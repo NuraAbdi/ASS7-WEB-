@@ -25,7 +25,7 @@
 
     <aside class="sidebar" id="sidebar" aria-hidden="true">
       <button class="close-btn" id="closeSidebar">✕</button>
-      <a href="/HTML/index.html" class="side-link">Home</a>
+      <a href="/index.html" class="side-link">Home</a>
       <a href="/HTML/index2.html" class="side-link">Apps</a>
       <a href="/HTML/catolog.html" class="side-link">Catalog</a>
       <a href="/HTML/about.html" class="side-link">About us</a>
@@ -39,12 +39,18 @@
           <a href="#" class="menu_logo">
             <img src="/img/360_F_699905865_uAhm2hwqnIucPWzmZXuE8VBJ7dKudgZR-removebg-preview.png" alt="D&C logo" width="44" height="44" />
             <span>D&C</span>
+            <div class="theme-toggle">
+              <label class="theme-switch">
+                <input type="checkbox" id="themeSwitch">
+                <span class="slider"></span>
+              </label>
+            </div>
           </a>
 
 
           
           <div class="menu_links">
-            <a href="/HTML/index.html" class="menu_link active">Home</a>
+            <a href="/index.html" class="menu_link active">Home</a>
             <a href="/HTML/index2.html" class="menu_link">Apps</a>
             <a href="/HTML/catolog.html" class="menu_link">Catalog</a>
             <a href="/HTML/about.html" class="menu_link">About us</a>
@@ -150,7 +156,7 @@
         <button id="searchBtn"><img src="https://png.klev.club/uploads/posts/2024-05/png-klev-club-pe1f-p-lupa-belaya-png-19.png" alt="" width="15"></button>
       </div>
 
-      <div class="our_services_content">
+      <div class="our_services_content">        
         <div class="service_card">
           <img src="/img/porsche-logo-png-design-116610760732vnljif0nf-removebg-preview.png" class="porche" alt="911" />
           <h3>Porche 911 GT</h3>
@@ -199,7 +205,35 @@
             A meticulously crafted 1:18 scale replica of the iconic 2019 Bugatti Chiron. Perfect for collectors and enthusiasts who appreciate precision and luxury in every detail.
           </p>
         </div>
+
+                             <!-- Скрытые карточки (появятся при нажатии Learn more) -->
+        <div class="our_services_content hidden-content">
+          <div class="service_card">
+            <img src="/img/Ferrari-F8-Tributo_283.png" alt="Ferrari" />
+            <h3>Ferrari F8 Tributo</h3>
+            <p>
+              Italian power and elegance in every line. Ferrari F8 Tributo delivers both beauty and pure racing DNA.
+            </p>
+          </div>
+          <div class="service_card">
+            <img src="/img/2024_aston-martin_db12_1-base_ext_032_noi.png" alt="Aston Martin" />
+            <h3>Aston Martin DBS</h3>
+            <p>
+              A blend of British craftsmanship and modern technology — the ultimate grand tourer for refined power.
+            </p>
+          </div>
+          <div class="service_card">
+            <img src="/img/bentley.png" alt="Bentley" />
+            <h3>Bentley Continental GT</h3>
+            <p>
+              Luxury and performance redefined. The Continental GT embodies timeless design with effortless speed.
+            </p>
+          </div>
+        </div>
       </div>
+
+ 
+
       <a href="#" class="our_services_button more-btn">Learn more</a>
     </section>
 
@@ -221,6 +255,7 @@
 
 <script src="/JS/script.js"></script>
 <script src="/JS/scroll.js"></script>
+<script src="/JS/theme-toggle.js"></script>
 
 
 

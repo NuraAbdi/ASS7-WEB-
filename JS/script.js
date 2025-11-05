@@ -91,23 +91,6 @@ stars.forEach((star, index) => {
 
 
 
-function changeLanguage(lang) {
-    const textElement = document.querySelector(".lang-text");
-    switch (lang) {
-      case "en":
-        textElement.textContent = "Hello! Welcome to our site.";
-        break;
-      case "ru":
-        textElement.textContent = "Привет! Добро пожаловать на наш сайт.";
-        break;
-      case "kk":
-        textElement.textContent = "Сәлем! Біздің сайтқа қош келдіңіз.";
-        break;
-      default:
-        textElement.textContent = "Language not supported.";
-    }
-  }
-
 
 
 
@@ -267,6 +250,33 @@ document.addEventListener("DOMContentLoaded", () => {
   document.addEventListener("click", (e) => {
     if (!e.target.closest(".search-bar")) {
       suggestionsBox.style.display = "none";
+    }
+  });
+});
+
+
+
+//Скрытые карточки в каталоге
+
+document.addEventListener('DOMContentLoaded', function() {
+  const moreBtn = document.querySelector('.more-btn');
+  const hiddenSection = document.querySelector('.hidden-content');
+
+  moreBtn.addEventListener('click', function(e) {
+    e.preventDefault();
+    
+    // Переключаем видимость
+    hiddenSection.classList.toggle('show');
+
+    // Меняем текст кнопки
+    if (hiddenSection.classList.contains('show')) {
+      moreBtn.textContent = 'Show less';
+      // Плавно прокручиваем к новым карточкам
+      hiddenSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    } else {
+      moreBtn.textContent = 'Learn more';
+      // Прокрутка обратно к началу секции
+      document.querySelector('.our_services_top').scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
   });
 });
